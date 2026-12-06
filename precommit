@@ -48,7 +48,7 @@ function main() {
   precommit_make
   sort_lists
   install_hooks
-
+  prebake validate
 }
 
 command="${1:-main}"
